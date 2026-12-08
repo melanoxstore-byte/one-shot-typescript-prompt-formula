@@ -1,0 +1,1 @@
+{"description":"A reusable prompt formula that gets an AI coding agent to ship a clean, zero-bug TypeScript app in one shot.","engines":{"node":">=22.18"},"license":"MIT","name":"one-shot-typescript-prompt-formula","private":true,"scripts":{"start":"node main.ts","test":"node --test tests/formula.test.ts"},"type":"module","version":"1.0.0"}
